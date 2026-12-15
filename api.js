@@ -1,0 +1,3 @@
+const api = "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiI3MzJlZDA3MThhMzY0MTA1NjkzMmU4NDU5NmRkMmQzYSIsIm5iZiI6MTc5Njc5MTQxOC4yMTIsInN1YiI6IjZiMThkYzdhMDE0NDVlOTAwNjE2NWY1YiIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.Fqo_qt86h4mUX0_ztUzZzLxT6SATytpwbnjFweaTlfk";
+
+export default api;
